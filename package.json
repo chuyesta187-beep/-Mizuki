@@ -1,32 +1,21 @@
 {
   "name": "allysync-pro",
   "version": "1.0.0",
-  "description": "Bot profesional de alianzas para Discord con sistema de partners, solicitudes, backups, API REST y dashboard.",
+  "description": "Bot profesional de alianzas para Discord",
   "type": "module",
   "main": "index.js",
+  "private": true,
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js"
   },
-  "keywords": [
-    "discord",
-    "discord-bot",
-    "discordjs",
-    "ally",
-    "partners",
-    "affiliates",
-    "express",
-    "quickdb"
-  ],
-  "author": "Keyner Adres",
-  "license": "MIT",
   "engines": {
-    "node": ">=20.0.0"
+    "node": "20.x"
   },
   "dependencies": {
     "better-sqlite3": "^11.10.0",
     "discord.js": "^14.21.0",
-    "dotenv": "^17.2.0",
+    "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "quick.db": "^9.1.7"
   }

@@ -1,0 +1,29 @@
+{
+  "name": "allysync-pro",
+  "version": "1.0.0",
+  "description": "AllySync Pro - Bot de Discord para gestión de alianzas y afiliaciones.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "allysync",
+    "bot",
+    "quickdb",
+    "express"
+  ],
+  "author": "NEROX",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/rest": "^2.4.3",
+    "better-sqlite3": "^11.9.1",
+    "discord.js": "^14.21.0",
+    "express": "^4.21.2",
+    "quick.db": "^9.1.7"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
